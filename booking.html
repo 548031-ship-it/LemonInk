@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a session | LEMON INK® Tattoo Studio, East London</title>
+  <meta name="description" content="Send a booking request to LEMON INK. Tell us your idea and your artist will reply within 2 working days.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" class="logo">LEMON INK<sup>®</sup></a>
+
+      <ul class="nav__list" id="nav-menu">
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="artists.html">Artists</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="booking.html" class="btn nav__cta" aria-current="page">Book a session</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE INTRO -->
+    <section class="page-intro">
+      <p class="label">LEMON INK / 04 Book a session</p>
+      <h1 class="page-intro__title">Your next<br>chapter.</h1>
+      <p class="page-intro__text">
+        It starts with an idea. Tell us a little about yours and we’ll work out the rest together. First tattoo? You’re in good hands.
+      </p>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="booking">
+
+      <form class="booking__form" id="booking-form" action="#" method="post" enctype="multipart/form-data">
+
+        <!-- 01 / About you -->
+        <fieldset class="form-section">
+          <legend class="label">01 / Tell us about you</legend>
+          <p class="form-note">Fields marked * are required. No payment is taken here.</p>
+
+          <div class="field">
+            <label for="name">Your name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="artist">Preferred artist *</label>
+            <select id="artist" name="artist" required>
+              <option value="" disabled selected>Choose an artist</option>
+              <option value="maya-reed">Maya Reed · Fine line / Botanical</option>
+              <option value="eli-stone">Eli Stone · Blackwork / Traditional</option>
+              <option value="noa-park">Noa Park · Ornamental / Custom</option>
+              <option value="help-me-decide">Help me decide</option>
+            </select>
+            <p class="field__hint">No preference? Choose Help me decide and we’ll find your match.</p>
+          </div>
+        </fieldset>
+
+        <!-- 02 / The tattoo -->
+        <fieldset class="form-section">
+          <legend class="label">02 / The tattoo</legend>
+
+          <div class="field">
+            <label for="placement">Placement *</label>
+            <input type="text" id="placement" name="placement" placeholder="e.g. Inner forearm" required>
+          </div>
+
+          <div class="field">
+            <label for="size">Approximate size *</label>
+            <select id="size" name="size" required>
+              <option value="" disabled selected>Choose a size</option>
+              <option value="under-5">Under 5 cm</option>
+              <option value="5-10">5–10 cm</option>
+              <option value="10-15">10–15 cm</option>
+              <option value="15-25">15–25 cm</option>
+              <option value="25-plus">25 cm +</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="idea">Tell us your idea *</label>
+            <textarea id="idea" name="idea" rows="6" required></textarea>
+            <p class="field__hint">Include the style, any important details and your preferred timing.</p>
+          </div>
+
+          <div class="field">
+            <label for="references">Reference images (optional)</label>
+            <div class="dropzone" id="dropzone">
+              <p>Drop your images here, or <label for="references" class="dropzone__browse">browse files</label></p>
+              <input type="file" id="references" name="references" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple>
+              <p class="field__hint">JPG, PNG or WEBP · Max 10 MB each · Up to 5</p>
+            </div>
+            <ul class="file-list" id="file-list" aria-live="polite"></ul>
+            <p class="field__hint">References help us understand your direction. We’ll create something original, not copy another artist’s work.</p>
+          </div>
+        </fieldset>
+
+        <!-- Consent + submit -->
+        <div class="form-submit">
+          <div class="field field--checkbox">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">I confirm I’m 18 or over and agree to the <a href="privacy.html">privacy policy</a>. My information will only be used to respond to this request. *</label>
+          </div>
+
+          <button type="submit" class="btn">Send my request</button>
+          <p class="form-note">This is a request, not a confirmed appointment. We’ll be in touch within 2 working days. Please check your spam folder, too.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+
+      </form>
+
+      <!-- SIDEBAR -->
+      <aside class="booking__aside">
+
+        <section class="steps">
+          <p class="label">Good to know / Before you book</p>
+          <h2 class="section-title">No pressure.<br>Just a plan.</h2>
+          <ol class="steps__list">
+            <li>
+              <h3>01 / We talk</h3>
+              <p>Your artist replies within 2 working days to discuss the idea, placement and a price estimate.</p>
+            </li>
+            <li>
+              <h3>02 / We find a date</h3>
+              <p>A free consultation if needed, then a date that works for both of you.</p>
+            </li>
+            <li>
+              <h3>03 / We make it real</h3>
+              <p>An £80 deposit holds your session and comes off the final cost. Then we draw, refine and tattoo.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="clear">
+          <h3 class="label">Clear from the start</h3>
+          <p>Studio minimum £100. Larger work is usually £150–£180 per hour. Your artist confirms a quote before you commit.</p>
+          <p>18+ with photo ID. Deposits are non refundable. Give us at least 72 hours’ notice to move your appointment and keep your deposit.</p>
+          <a href="faq.html#booking" class="link-arrow">Read the booking FAQ</a>
+        </section>
+
+        <section class="question">
+          <h3 class="label">Just a question?</h3>
+          <p><a href="mailto:lemon.ink.gb@gmail.com">lemon.ink.gb@gmail.com</a></p>
+          <p>We’re happy to talk it through.</p>
+        </section>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="footer__grid">
+
+      <p class="footer__tagline">Independent by design.</p>
+
+      <nav class="footer__col" aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="artists.html">Artists</a></li>
+          <li><a href="faq.html#aftercare">Aftercare</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <address>
+          18 Redchurch Street,<br>
+          London E2 7DP
+        </address>
+        <p>Tuesday – Saturday<br>11:00–19:00</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=18+Redchurch+Street+London+E2+7DP" target="_blank" rel="noopener" class="link-arrow">Get directions</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Say hello</h4>
+        <ul>
+          <li><a href="mailto:lemon.ink.gb@gmail.com">lemon.ink.gb@gmail.com</a></li>
+          <li><a href="tel:+442079460826">+44 (0)20 7946 0826</a></li>
+          <li><a href="https://instagram.com/lemonink.studio" target="_blank" rel="noopener">Instagram @lemonink.studio</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="footer__wordmark" aria-hidden="true">LEMON INK<sup>®</sup></p>
+
+    <div class="footer__legal">
+      <small>© 2026 LEMON INK Studio</small>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

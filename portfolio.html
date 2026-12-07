@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | LEMON INK® Tattoo Studio, East London</title>
+  <meta name="description" content="Selected custom tattoos from LEMON INK: fine line, blackwork, traditional, ornamental and custom work, 2024–26.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" class="logo">LEMON INK<sup>®</sup></a>
+
+      <ul class="nav__list" id="nav-menu">
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="artists.html">Artists</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="booking.html" class="btn nav__cta">Book a session</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE INTRO -->
+    <section class="page-intro">
+      <p class="label">LEMON INK / 01 Portfolio / 2024–26</p>
+      <h1 class="page-intro__title">Work that<br>speaks.</h1>
+      <p class="page-intro__text">
+        Different skin. Different stories. A selection of custom pieces, fresh perspectives and ink that’s settled in.
+      </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+
+      <!-- Filters -->
+      <div class="gallery__bar">
+        <ul class="filters" aria-label="Filter tattoos by style">
+          <li><button type="button" class="filter is-active" data-filter="all">All work</button></li>
+          <li><button type="button" class="filter" data-filter="fine-line">Fine line</button></li>
+          <li><button type="button" class="filter" data-filter="blackwork">Blackwork</button></li>
+          <li><button type="button" class="filter" data-filter="traditional">Traditional</button></li>
+          <li><button type="button" class="filter" data-filter="ornamental">Ornamental</button></li>
+          <li><button type="button" class="filter" data-filter="custom">Custom</button></li>
+        </ul>
+        <p class="gallery__count label">Selected tattoos / <span id="gallery-count">06</span></p>
+      </div>
+
+      <!-- Grid -->
+      <ul class="gallery__grid">
+
+        <li class="piece" data-category="fine-line"
+            data-title="Wild, by nature"
+            data-style="Fine line / Botanical"
+            data-description="A small reminder to grow at your own pace. A freehand wildflower, drawn to follow the natural movement of the arm."
+            data-artist="Maya Reed"
+            data-placement="Inner forearm 12 cm"
+            data-healed="Healed 6 months"
+            data-image="img/wild-by-nature.jpg">
+          <button type="button" class="piece__button">
+            <span class="piece__media">
+              <img src="img/wild-by-nature.jpg" alt="Fine line wildflower tattoo on an inner forearm">
+              <span class="piece__badge label">Made one of one</span>
+              <span class="piece__view label">View piece</span>
+            </span>
+            <span class="piece__meta label">Fine line · Healed · 6 months</span>
+            <span class="piece__title">Wild, by nature</span>
+            <span class="piece__info">Maya Reed · Inner forearm</span>
+          </button>
+        </li>
+
+        <li class="piece" data-category="blackwork"
+            data-title="After the dark"
+            data-style="Blackwork"
+            data-description="Add a short description here."
+            data-artist="Eli Stone"
+            data-placement="Upper arm"
+            data-healed="Healed 4 months"
+            data-image="img/after-the-dark.jpg">
+          <button type="button" class="piece__button">
+            <span class="piece__media">
+              <img src="img/after-the-dark.jpg" alt="Blackwork tattoo on an upper arm">
+              <span class="piece__badge label">Made one of one</span>
+              <span class="piece__view label">View piece</span>
+            </span>
+            <span class="piece__meta label">Blackwork · Healed · 4 months</span>
+            <span class="piece__title">After the dark</span>
+            <span class="piece__info">Eli Stone · Upper arm</span>
+          </button>
+        </li>
+
+        <li class="piece" data-category="ornamental"
+            data-title="A little symmetry"
+            data-style="Ornamental"
+            data-description="Add a short description here."
+            data-artist="Noa Park"
+            data-placement="Upper back"
+            data-healed="Healed 3 months"
+            data-image="img/a-little-symmetry.jpg">
+          <button type="button" class="piece__button">
+            <span class="piece__media">
+              <img src="img/a-little-symmetry.jpg" alt="Ornamental symmetrical tattoo on an upper back">
+              <span class="piece__badge label">Made one of one</span>
+              <span class="piece__view label">View piece</span>
+            </span>
+            <span class="piece__meta label">Ornamental · Healed · 3 months</span>
+            <span class="piece__title">A little symmetry</span>
+            <span class="piece__info">Noa Park · Upper back</span>
+          </button>
+        </li>
+
+        <li class="piece" data-category="traditional"
+            data-title="Homeward bound"
+            data-style="Traditional"
+            data-description="Add a short description here."
+            data-artist="Eli Stone"
+            data-placement="Calf"
+            data-healed="Healed 8 months"
+            data-image="img/homeward-bound.jpg">
+          <button type="button" class="piece__button">
+            <span class="piece__media">
+              <img src="img/homeward-bound.jpg" alt="Traditional tattoo on a calf">
+              <span class="piece__badge label">Made one of one</span>
+              <span class="piece__view label">View piece</span>
+            </span>
+            <span class="piece__meta label">Traditional · Healed · 8 months</span>
+            <span class="piece__title">Homeward bound</span>
+            <span class="piece__info">Eli Stone · Calf</span>
+          </button>
+        </li>
+
+        <li class="piece" data-category="custom"
+            data-title="Never a straight line"
+            data-style="Custom"
+            data-description="Add a short description here."
+            data-artist="Noa Park"
+            data-placement="Forearm"
+            data-healed="Healed 2 months"
+            data-image="img/never-a-straight-line.jpg">
+          <button type="button" class="piece__button">
+            <span class="piece__media">
+              <img src="img/never-a-straight-line.jpg" alt="Custom abstract tattoo on a forearm">
+              <span class="piece__badge label">Made one of one</span>
+              <span class="piece__view label">View piece</span>
+            </span>
+            <span class="piece__meta label">Custom · Healed · 2 months</span>
+            <span class="piece__title">Never a straight line</span>
+            <span class="piece__info">Noa Park · Forearm</span>
+          </button>
+        </li>
+
+        <li class="piece" data-category="fine-line"
+            data-title="Room to grow"
+            data-style="Fine line"
+            data-description="Add a short description here."
+            data-artist="Maya Reed"
+            data-placement="Upper arm"
+            data-healed="Healed 5 months"
+            data-image="img/room-to-grow.jpg">
+          <button type="button" class="piece__button">
+            <span class="piece__media">
+              <img src="img/room-to-grow.jpg" alt="Fine line tattoo on an upper arm">
+              <span class="piece__badge label">Made one of one</span>
+              <span class="piece__view label">View piece</span>
+            </span>
+            <span class="piece__meta label">Fine line · Healed · 5 months</span>
+            <span class="piece__title">Room to grow</span>
+            <span class="piece__info">Maya Reed · Upper arm</span>
+          </button>
+        </li>
+
+      </ul>
+
+      <p class="gallery__note">Every piece is drawn for its wearer. These works are here for inspiration, never replication.</p>
+    </section>
+
+    <!-- IMAGE PREVIEW (modal) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox__inner">
+
+        <div class="lightbox__top">
+          <p class="label">Image preview / <span id="lightbox-index">01</span> of <span id="lightbox-total">06</span></p>
+          <button type="button" class="lightbox__close" id="lightbox-close">Close</button>
+        </div>
+
+        <div class="lightbox__body">
+          <div class="lightbox__media">
+            <img src="img/wild-by-nature.jpg" alt="" id="lightbox-image">
+          </div>
+
+          <div class="lightbox__details">
+            <p class="label" id="lightbox-style">Fine line / Botanical</p>
+            <h2 id="lightbox-title">Wild, by nature.</h2>
+            <p id="lightbox-description">A small reminder to grow at your own pace. A freehand wildflower, drawn to follow the natural movement of the arm.</p>
+
+            <dl class="lightbox__facts">
+              <div>
+                <dt class="label">Artist</dt>
+                <dd id="lightbox-artist">Maya Reed</dd>
+              </div>
+              <div>
+                <dt class="label">Placement</dt>
+                <dd id="lightbox-placement">Inner forearm 12 cm</dd>
+              </div>
+              <div>
+                <dt class="label">Photograph</dt>
+                <dd id="lightbox-healed">Healed 6 months</dd>
+              </div>
+            </dl>
+
+            <div class="lightbox__nav">
+              <button type="button" id="lightbox-prev">← Previous</button>
+              <button type="button" id="lightbox-next">Next →</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+      <p class="label">Your idea. Our hands. Something real.</p>
+      <h2 class="cta__title">Let’s make<br>it permanent.</h2>
+      <p class="cta__text">A tiny thought or a fully formed vision. Tell us what you have in mind. We’ll take it from there.</p>
+      <a href="booking.html" class="btn">Book a session</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="footer__grid">
+
+      <p class="footer__tagline">Independent by design.</p>
+
+      <nav class="footer__col" aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="artists.html">Artists</a></li>
+          <li><a href="faq.html#aftercare">Aftercare</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <address>
+          18 Redchurch Street,<br>
+          London E2 7DP
+        </address>
+        <p>Tuesday – Saturday<br>11:00–19:00</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=18+Redchurch+Street+London+E2+7DP" target="_blank" rel="noopener" class="link-arrow">Get directions</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Say hello</h4>
+        <ul>
+          <li><a href="mailto:lemon.ink.gb@gmail.com">lemon.ink.gb@gmail.com</a></li>
+          <li><a href="tel:+442079460826">+44 (0)20 7946 0826</a></li>
+          <li><a href="https://instagram.com/lemonink.studio" target="_blank" rel="noopener">Instagram @lemonink.studio</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="footer__wordmark" aria-hidden="true">LEMON INK<sup>®</sup></p>
+
+    <div class="footer__legal">
+      <small>© 2026 LEMON INK Studio</small>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
