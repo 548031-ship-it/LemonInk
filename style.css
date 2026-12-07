@@ -384,7 +384,7 @@ button.btn { font-family: var(--font-body); }
 }
 .piece__media { position: relative; display: block; overflow: hidden; border: var(--line); border-radius: var(--radius); background: var(--ink); }
 .piece__media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1); transition: transform .4s, opacity .25s; }
-.piece__button:hover .piece__media img { transform: scale(1.04); opacity: .8; }
+.piece__button:hover .piece__media img { transform: scale(1.04); opacity: .8; filter: grayscale(60%);}
 .piece__badge {
   position: absolute;
   top: 12px;
@@ -441,7 +441,7 @@ button.btn { font-family: var(--font-body); }
 .lightbox__close:hover { background: var(--lemon); color: var(--ink); }
 .lightbox__body { display: grid; grid-template-columns: 1.1fr .9fr; }
 .lightbox__media { background: var(--ink); border-right: var(--line); }
-.lightbox__media img { width: 100%; height: 100%; max-height: 78vh; object-fit: cover; filter: grayscale(1); }
+.lightbox__media img { width: 100%; height: 100%; max-height: 78vh; object-fit: cover; }
 .lightbox__details { display: flex; flex-direction: column; gap: 20px; padding: clamp(20px, 3vw, 40px); }
 .lightbox h2 { font-size: clamp(40px, 5vw, 72px); }
 .lightbox__facts { border-top: var(--line); }
